@@ -1,0 +1,5 @@
+{
+  "name": "ViralShorts AI",
+  "description": "An intelligent video analysis tool that deconstructs content and generates viral short-form concepts using Gemini 3 Pro with deep thinking capabilities.",
+  "requestFramePermissions": []
+}
